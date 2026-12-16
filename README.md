@@ -93,6 +93,8 @@ great software, presented by GitHub. October 1 & 2, 2015, SF.
 - [FeatHub](https://feathub.com/) - Feature voting for GitHub.
 - [multi-gitter](https://github.com/lindell/multi-gitter) - Update multiple repositories in bulk.
 
+- [Traffic Dashboard](https://github.com/uniqueopensource/traffic-dashboard) - Archives daily repository views and clones and generates an embeddable README dashboard.
+
 ## Novel uses of GitHub
 
 - [Mozilla Festival](https://github.com/mozilla/mozfest-program) - Mozfest 2015 Program on GitHub.
