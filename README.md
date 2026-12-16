@@ -92,6 +92,7 @@ great software, presented by GitHub. October 1 & 2, 2015, SF.
 - [Octotree](https://www.octotree.io/) - Browser extension that enhances GitHub code browsing and pull request reviewing. Available on Chrome, Firefox, Opera and Safari.
 - [FeatHub](https://feathub.com/) - Feature voting for GitHub.
 - [multi-gitter](https://github.com/lindell/multi-gitter) - Update multiple repositories in bulk.
+- [GitMetrics](https://github.com/JeanExtreme002/GitMetrics) - Local dashboard for your repositories: stars, traffic beyond 14 days, commits, pull requests, reviews and Actions.
 
 ## Novel uses of GitHub
 
